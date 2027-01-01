@@ -20,16 +20,16 @@
     "types": "wrangler types worker/worker-configuration.d.ts"
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.69.1",
-    "@types/node": "24.19.2",
-    "@types/three": "0.187.0",
-    "typescript": "7.0.2",
-    "vite": "8.3.8",
-    "vitest": "5.1.0",
-    "wrangler": "4.162.0"
+    "@cloudflare/vite-plugin": "2.2.3",
+    "@types/node": "24.19.5",
+    "@types/three": "0.188.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
   },
   "overrides": {
     "undici": "^7.30.1"
